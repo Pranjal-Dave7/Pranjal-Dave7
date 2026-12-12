@@ -7,13 +7,9 @@
 - Web: HTML, CSS, JS
 
 => Focused on:
-- Core Engineering: Mastering DSA in Java
+- Core Engineering: Mastering DSA in C++
 - Development: Building full-stack web applications 
 - Background: Leveraging a foundation in defensive Cybersecurity (OSINT & GRC) as I build software applications. 
-
-=> Currently learning:
-- Node.js
-- Spring Boot
 
 
 
